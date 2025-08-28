@@ -1,0 +1,8 @@
+langchain
+langchain-community
+transformers
+faiss-cpu
+sentence-transformers
+torch
+numpy
+pypdf
